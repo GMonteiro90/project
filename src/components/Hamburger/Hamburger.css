@@ -1,0 +1,12 @@
+.hamburger {
+	width: 30px;
+	flex-direction: column;
+	gap: 6px;
+	cursor: pointer;
+}
+
+.burger {
+	height: 3px;
+	background: black;
+	border-radius: 2px;
+}
